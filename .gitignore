@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myDjangoEnv/
+venv/
+
+# Django
+db.sqlite3
+.env
+
+# IDE
+.vscode/
+.idea/
